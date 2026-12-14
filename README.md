@@ -10,6 +10,9 @@ I build small, focused things in Linux, AI, and math — and break a lot of them
 name:        Harish Kumar
 interests:   [Linux, AI, Mathematics, Systems Design]
 learning:    Machine Learning, Systems Design
+languages:   [Python, TypeScript, JavaScript, C, Bash]
+tools:       [Git, Docker, PostgreSQL, MongoDB]
+badges:      [MongoDB, Networking, Cybersecurity]
 also:        web novel reader — currently on "Shadow Slave"
 philosophy:  "Learn by building"
 editors:     [VS Code, Vim, Sublime Text]
